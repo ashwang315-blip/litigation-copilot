@@ -25,4 +25,4 @@ npm run dev
 npm run build
 ```
 
-项目基于 React、Next.js、Vinext，并兼容 Cloudflare Worker 部署。
+项目基于 React、Next.js、Vinext，并兼容 Cloudflare Workers 自动部署。
